@@ -1,0 +1,5 @@
+{
+  "name": "madis",
+  "version": "0.1.0",
+  "description": "Title length checks for HTML pages (typescript, single file, no dependencies)"
+}
